@@ -1,0 +1,450 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+.img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img img {
+    display: block;
+    width: 166px;
+    height: auto;
+}
+
+.head {
+    padding: 25px;
+    background-color: rgb(177, 136, 83);
+}
+
+.but {
+    justify-content: center;
+    display: flex;
+    gap: 25px;
+}
+
+.but ul {
+    display: flex;
+    gap: 32px;
+    background: transparent;
+    list-style: none;
+    font-size: 16px;
+}
+
+.but ul li {
+    font-family: "Inter Tight", Sans-serif;
+}
+
+button:hover {
+    color: white;
+}
+
+.home {
+    color: white;
+}
+
+.first {
+    background-image: url(images/secetion\ 1.jpg);
+    background-position: center center;
+    background-size: cover;
+    height: 630px;
+    width: 100%;
+}
+
+.ss {
+    color: white;
+    text-align: center;
+    align-content: center;
+    height: 100%;
+}
+
+.ss h1 {
+    padding-top: 20px;
+    font-size: 50px;
+    font-family: "Poppins", Sans-serif;
+}
+
+.ss p {
+    padding-top: 20px;
+    font-size: 20px;
+    font-family: "Inter Tight", Sans-serif;
+}
+
+.u {
+    padding-top: 20px;
+}
+
+.u button {
+    background-color: black;
+    color: white;
+    padding: 10px 15px 10px 15px;
+    border-radius: 25px;
+}
+
+button:hover {
+    background-color: transparent;
+}
+
+.second {
+    display: flex;
+    gap: 50px;
+    padding-bottom: 50px;
+    padding-top: 90px;
+    justify-content: center;
+}
+
+.q {
+    width: 500px;
+}
+
+.q h1 {
+    padding-bottom: 20px;
+}
+
+.q p {
+    font-size: 20px;
+}
+
+.q h2 {
+    padding-top: 15px;
+}
+
+.d {
+    width: 500px;
+}
+
+.d img {
+    border-radius: 28px;
+    width: 100%;
+}
+
+.q ol {
+    font-size: 18px;
+}
+
+.q ol li {
+    padding: 9px;
+    border-bottom: 1px solid black;
+}
+
+.o {
+    padding-top: 25px;
+}
+
+.o button {
+    padding: 10px;
+    font-size: 18px;
+    background-color: rgb(19, 54, 8);
+    color: white;
+    border: none;
+}
+
+.k {
+    text-align: center;
+}
+
+.k h1 {
+    font-size: 28px;
+    padding-top: 100px;
+    padding-bottom: 9px;
+}
+
+.k p {
+    font-size: 20px;
+    padding-bottom: 80px;
+}
+
+.forth {
+    padding-bottom: 30px;
+}
+
+.g {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    padding-top: 50px;
+    background-color: rgb(19, 54, 8);
+    gap: 30px;
+    padding-bottom: 50px;
+    color: white;
+}
+
+.members {
+    font-size: 25px;
+    padding: 25px;
+    border-radius: 32px;
+    box-shadow: 0px 2px 19px 0px white;
+}
+
+.funerals {
+    font-size: 25px;
+    padding: 25px;
+    border-radius: 32px;
+    box-shadow: 0px 2px 19px 0px white;
+}
+
+.serving {
+    font-size: 25px;
+    padding: 25px;
+    border-radius: 32px;
+    box-shadow: 0px 2px 19px 0px white;
+}
+
+.Volunteers {
+    font-size: 25px;
+    padding: 25px;
+    border-radius: 32px;
+    box-shadow: 0px 2px 19px 0px white;
+}
+
+.one {
+    text-align: center;
+}
+
+.one h1 {
+    font-size: 30px;
+    padding-top: 100px;
+    padding-bottom: 15px;
+}
+
+.one p {
+    font-size: 22px;
+}
+
+.two {
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+    padding-bottom: 45px;
+    gap: 32px;
+}
+
+.uv {
+    width: 300px;
+    padding: 18px;
+    justify-content: center;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0px 0px 10px 0px rgba(137, 135, 135, 0.5);
+}
+
+.uv p {
+    font-size: 16px;
+    font-weight: 300;
+    padding-bottom: 20px;
+}
+
+.uv img {
+    width: 40px;
+    height: 40px;
+    border-radius: 32px;
+}
+
+.hr {
+    width: 300px;
+    border-radius: 14px;
+    padding: 18px;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0px 0px 10px 0px rgba(137, 135, 135, 0.5);
+}
+
+.hr p {
+    font-size: 16px;
+    font-weight: 300;
+    padding-bottom: 20px;
+}
+
+.hr img {
+    width: 40px;
+    height: 40px;
+    border-radius: 32px;
+}
+
+.aa {
+    width: 300px;
+    border-radius: 14px;
+    padding: 18px;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0px 0px 10px 0px rgba(137, 135, 135, 0.5);
+}
+
+.aa  p {
+    font-size: 16px;
+    font-weight: 300;
+    padding-bottom: 20px;
+}
+
+.aa  img {
+    width: 40px;
+    height: 40px;
+    border-radius: 32px;
+}
+
+.bb {
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.sixth {
+    display: flex;
+    gap: 40px;
+    padding-top: 80px;
+    justify-content: center;
+    padding-bottom: 60px;
+}
+
+.li {
+    width: 400px;
+    justify-content: center;
+}
+
+.li p {
+    font-size: 20px;
+}
+
+.li img {
+    width: 100px;
+    justify-content: center;
+}
+
+.li h1 {
+    padding-bottom: 10px;
+}
+
+.tt {
+    width: 400px;
+}
+
+.tt button {
+    background: transparent;
+    border: none;
+    padding-bottom: 20px;
+    font-size: 15px;
+}
+
+.tt button:hover {
+    color: brown;
+}
+
+.gg {
+    width: 500px;
+}
+
+.gg h1 {
+    padding-bottom: 20px;
+}
+
+.seventh {
+    background-color: black;
+    text-align: center;
+}
+
+.seventh p {
+    color: white;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.ii img {
+    display: block;
+    width: 100px;
+    height: auto;
+}
+
+@media (max-width: 760px){
+
+    .second {
+        flex-direction: column;
+        width: 350px;
+    }
+
+    .second p {
+        font-size: 18px;
+    }
+
+    .q {
+        width: 400px;
+    }
+
+    .d {
+        width: 400px;
+    }
+
+    .but ul li {
+        font-size: 8px;
+    }
+
+    .g {
+        flex-direction: column;
+    }
+
+    .two {
+        flex-direction: column;
+    }
+
+    .sixth {
+        flex-direction: column;
+    }
+
+    .img img {
+        width: 106px;
+    }
+
+    .head {
+        display: none;
+    }
+
+    .first {
+        max-width: 767px;
+        height: 350px;
+    }
+
+    .first h1 {
+        font-size: 32px;
+    }
+
+    .first p {
+        font-size: 28px;
+        font-weight: 400;
+    }
+
+    .uv {
+        width: 400px;
+    }
+
+    .img {
+        justify-content: left;
+    }
+
+    .hr {
+        width: 400px;
+    }
+
+    .aa {
+        width: 400px;
+    }
+
+    .sixth {
+        width: 380px;
+        padding-left: 20px;
+    }
+
+    .li {
+        width: 380px;
+    }
+
+    .li p {
+        font-size: 18px;
+    }
+
+    .gg {
+        width: 380px;
+    }
+
+}
